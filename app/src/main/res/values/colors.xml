@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Glassmorphism colour tokens (see the PRD's UI design system). -->
+<resources>
+    <!-- App background gradient and glow blobs -->
+    <color name="bg_start">#1E1B4B</color>
+    <color name="bg_center">#4C1D95</color>
+    <color name="bg_end">#1E3A8A</color>
+    <color name="blob_violet">#808B5CF6</color>
+    <color name="blob_violet_clear">#008B5CF6</color>
+    <color name="blob_blue">#803B82F6</color>
+    <color name="blob_blue_clear">#003B82F6</color>
+
+    <!-- Glass surfaces (ARGB: the first two digits are the opacity) -->
+    <color name="glass_surface">#1FFFFFFF</color>   <!-- white 12%: cards -->
+    <color name="glass_input">#14FFFFFF</color>     <!-- white 8%: text fields -->
+    <color name="glass_stroke">#40FFFFFF</color>    <!-- white 25%: 1dp borders -->
+    <color name="divider">#26FFFFFF</color>         <!-- white 15% -->
+    <color name="handle">#59FFFFFF</color>          <!-- white 35% -->
+    <color name="glass_strong">#F21E1B4B</color>    <!-- indigo 95%: bottom navigation -->
+    <color name="dialog_surface">#26225E</color>    <!-- dialogs, bottom sheet, dropdown -->
+    <color name="snackbar_surface">#2E2A6B</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#C7D2FE</color>
+
+    <!-- Accent -->
+    <color name="accent">#A78BFA</color>
+    <color name="accent_light">#C4B5FD</color>
+    <color name="on_accent">#1E1B4B</color>
+    <color name="accent_container">#5B4A9E</color>
+
+    <!-- Expiry status: used ONLY for expiry, never for decoration -->
+    <color name="status_expired">#F87171</color>
+    <color name="status_soon">#FB923C</color>
+    <color name="status_fresh">#4ADE80</color>
+    <color name="status_expired_bg">#2EF87171</color>
+    <color name="status_soon_bg">#2EFB923C</color>
+    <color name="status_fresh_bg">#294ADE80</color>
+
+    <color name="error">#FCA5A5</color>
+</resources>

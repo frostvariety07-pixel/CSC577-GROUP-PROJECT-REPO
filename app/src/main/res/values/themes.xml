@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- One dark glass theme for the whole app.
+         Delete res/values-night/themes.xml so dark mode does not replace this theme. -->
+    <style name="Base.Theme.PantryExpiryTracker" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryContainer">@color/accent_container</item>
+        <item name="colorOnPrimaryContainer">@color/text_primary</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="colorSecondaryContainer">@color/accent_container</item>
+        <item name="colorOnSecondaryContainer">@color/text_primary</item>
+
+        <item name="colorSurface">@color/bg_start</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorSurfaceContainerLow">@color/dialog_surface</item>   <!-- bottom sheet -->
+        <item name="colorSurfaceContainer">@color/dialog_surface</item>      <!-- menus -->
+        <item name="colorSurfaceContainerHigh">@color/dialog_surface</item>  <!-- dialogs -->
+        <item name="colorOutline">@color/glass_stroke</item>
+        <item name="colorError">@color/error</item>
+
+        <!-- Snackbar -->
+        <item name="colorInverseSurface">@color/snackbar_surface</item>
+        <item name="colorInverseOnSurface">@color/text_primary</item>
+        <item name="colorInversePrimary">@color/accent</item>
+
+        <item name="android:colorBackground">@color/bg_start</item>
+        <!-- The gradient sits behind every screen; screens themselves stay transparent. -->
+        <item name="android:windowBackground">@drawable/bg_app_gradient</item>
+    </style>
+
+    <style name="Theme.PantryExpiryTracker" parent="Base.Theme.PantryExpiryTracker" />
+
+    <!-- Frosted glass card: translucent fill, thin white border, no shadow. -->
+    <style name="Widget.Pantry.GlassCard" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/glass_surface</item>
+        <item name="strokeColor">@color/glass_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <!-- Glass text field -->
+    <style name="Widget.Pantry.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/glass_input</item>
+        <item name="boxStrokeColor">@color/input_stroke</item>
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="hintTextColor">@color/accent</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="helperTextTextColor">@color/text_secondary</item>
+        <item name="errorTextColor">@color/error</item>
+    </style>
+
+    <!-- One row in the item actions bottom sheet -->
+    <style name="Widget.Pantry.SheetAction">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+        <item name="android:drawablePadding">16dp</item>
+        <item name="android:drawableTint">@color/accent_light</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- Small pill label, e.g. "2 days left". Its colours are set in code. -->
+    <style name="Widget.Pantry.Badge">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:background">@drawable/bg_badge</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.Pantry.ScreenTitle" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textSize">24sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Pantry.Subtitle" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.Pantry.FieldLabel" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+</resources>

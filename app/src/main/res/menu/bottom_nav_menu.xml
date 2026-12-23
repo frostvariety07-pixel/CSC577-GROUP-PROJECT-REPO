@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The 4 tabs of the bottom navigation bar. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_pantry"
+        android:icon="@drawable/ic_pantry"
+        android:title="@string/nav_pantry" />
+    <item
+        android:id="@+id/nav_expiring"
+        android:icon="@drawable/ic_expiring"
+        android:title="@string/nav_expiring" />
+    <item
+        android:id="@+id/nav_shopping"
+        android:icon="@drawable/ic_shopping"
+        android:title="@string/nav_shopping" />
+    <item
+        android:id="@+id/nav_categories"
+        android:icon="@drawable/ic_category"
+        android:title="@string/nav_categories" />
+</menu>

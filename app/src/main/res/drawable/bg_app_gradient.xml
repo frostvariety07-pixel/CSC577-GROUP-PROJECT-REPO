@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App background: indigo-violet-blue gradient with two soft glowing blobs.
+     Android Views cannot blur what is behind a card, so the "frost" is faked
+     with translucent cards on top of this background. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:startColor="@color/bg_start"
+                android:centerColor="@color/bg_center"
+                android:endColor="@color/bg_end" />
+        </shape>
+    </item>
+    <item
+        android:width="360dp"
+        android:height="360dp"
+        android:gravity="top|end"
+        android:top="-80dp"
+        android:right="-120dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="180dp"
+                android:startColor="@color/blob_violet"
+                android:endColor="@color/blob_violet_clear" />
+        </shape>
+    </item>
+    <item
+        android:width="320dp"
+        android:height="320dp"
+        android:gravity="bottom|start"
+        android:bottom="40dp"
+        android:left="-110dp">
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="160dp"
+                android:startColor="@color/blob_blue"
+                android:endColor="@color/blob_blue_clear" />
+        </shape>
+    </item>
+</layer-list>
